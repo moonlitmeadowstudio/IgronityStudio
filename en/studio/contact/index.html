@@ -13,7 +13,7 @@
     <header class="studio-support-intro">
       <a class="studio-support-home studio-support-link" href="/IgronityStudio/en/studio">Igronity Studio</a>
       <h1>Support</h1><p>Find your app, get help with purchases, or read our privacy policies.</p>
-      <p id="studio-support-email">Email support at <a class="studio-support-link" href="mailto:moonlitmeadowstudio@gmail.com">moonlitmeadowstudio@gmail.com</a>.</p>
+      <p>Email support at <a class="studio-support-link" href="mailto:moonlitmeadowstudio@gmail.com">moonlitmeadowstudio@gmail.com</a>.</p>
     </header>
     <section class="studio-support-apps" aria-label="Apps"><article class="studio-support-app studio-support-app-domik">
     <div class="studio-support-app-info"><img src="/IgronityStudio/studio/domik-app-icon.webp" width="72" height="72" alt="">
@@ -41,18 +41,4 @@
   </main></div></div>
 
 
-  <script>
-    (() => {
-      const root = document.getElementById('root');
-      const email = document.getElementById('studio-support-email');
-      const supportPath = '/IgronityStudio/en/studio/contact';
-
-      // Preserve the email link when the app renders the support page.
-      new MutationObserver(() => {
-        if (location.pathname.replace(/\/$/, '') !== supportPath) return;
-        const intro = root.querySelector('.studio-support-intro');
-        if (intro && !intro.contains(email)) intro.append(email);
-      }).observe(root, { childList: true, subtree: true });
-    })();
-  </script>
 </body></html>
